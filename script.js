@@ -5,7 +5,6 @@
     const bookmarkUrlInput = document.getElementById("bookmark-url");
 
     document.addEventListener("DOMContentLoaded", loadBookmarks);
-
     // Helper: Show modal
     function showConfirm(message, callback) {
       const modal = document.getElementById("confirmModal");
@@ -15,8 +14,7 @@
 
       msg.textContent = message;
       modal.classList.remove("hidden");
-
-      // Remove old listeners by cloning buttons
+    // Remove old listeners by cloning buttons
       yesBtn.replaceWith(yesBtn.cloneNode(true));
       noBtn.replaceWith(noBtn.cloneNode(true));
 
